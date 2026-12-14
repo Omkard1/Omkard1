@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-3d.gif" alt="Omkar Ranjeet Dhaibar — IT Infrastructure & Operations. Animated 3D server environment rotating to show physical depth." width="100%">
+  <img src="assets/omkar-portrait-banner.gif" alt="Omkar Ranjeet Dhaibar — IT Infrastructure & Operations. Photo-based digital portrait with animated layered 3D-style depth." width="100%">
 </p>
 
 <h1 align="center">Omkar Ranjeet Dhaibar</h1>
