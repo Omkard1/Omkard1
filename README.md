@@ -47,6 +47,22 @@ Regulated banking and enterprise end-user support through contractual client ass
 
 [Explore the full project portfolio and career timeline](https://omkard1.github.io/#work)
 
+## Interactive enterprise operations lab
+
+**[Launch all seven live browser demonstrations](https://omkard1.github.io/labs/)** · [Source and documentation](https://github.com/Omkard1/omkard1.github.io/tree/main/labs)
+
+| Demo | Focus |
+| --- | --- |
+| [Network architecture](https://omkard1.github.io/labs/#network) | VLAN access decisions and simulated WAN failover |
+| [Endpoint compliance](https://omkard1.github.io/labs/#intune) | Fictional device security baseline and access evaluation |
+| [IT asset dashboard](https://omkard1.github.io/labs/#assets) | Filter and export synthetic inventory |
+| [PowerShell reporting](https://omkard1.github.io/labs/#automation) | CSV-based audit preview and downloadable script |
+| [Project and vendor management](https://omkard1.github.io/labs/#procurement) | Weighted bid evaluation and budget checks |
+| [Backup and disaster recovery](https://omkard1.github.io/labs/#recovery) | RPO/RTO and integrity validation |
+| [Incident SOP](https://omkard1.github.io/labs/#sop) | Priority classification and handover checklist |
+
+All scenarios use fictional enterprise data and are portfolio demonstrations, not production deployments.
+
 ## Education and certifications
 
 - B.E. Computer Engineering — Savitribai Phule Pune University (2024)
