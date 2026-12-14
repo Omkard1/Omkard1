@@ -47,6 +47,22 @@ Regulated banking and enterprise end-user support through contractual client ass
 
 [Explore the full project portfolio and career timeline](https://omkard1.github.io/#work)
 
+## IT Leadership Experience
+
+**[Open the expanded executive portfolio](https://omkard1.github.io/leadership/)** · [Download public ATS résumé](https://omkard1.github.io/leadership/resources/Omkar_Dhaibar_Public_ATS_Resume.pdf)
+
+| Experience | Explore |
+| --- | --- |
+| [Operations command centre](https://omkard1.github.io/leadership/#command) | Synthetic estate monitoring, failure scenarios, incident tracking |
+| [3D infrastructure digital twin](https://omkard1.github.io/leadership/#twin) | WebGL rack model linked to simulated component state |
+| [IT manager dashboard](https://omkard1.github.io/leadership/#manager) | CAPEX/OPEX, budget, renewals and vendor performance |
+| [Security command centre](https://omkard1.github.io/leadership/#security) | Defensive alert review and response workflow |
+| [Recruiter FAQ companion](https://omkard1.github.io/leadership/#assistant) | Curated local answers about experience |
+| [Professional case studies](https://omkard1.github.io/leadership/#cases) | Career scope, approach and interactive timeline |
+| [Career toolkit](https://omkard1.github.io/leadership/#resources) | Public résumé, document-checked certificates, interview practice and reusable templates |
+
+All dashboards and alerts are educational simulations. Professional case studies are presented separately.
+
 ## Interactive enterprise operations lab
 
 **[Launch all seven live browser demonstrations](https://omkard1.github.io/labs/)** · [Source and documentation](https://github.com/Omkard1/omkard1.github.io/tree/main/labs)
