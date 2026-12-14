@@ -1,17 +1,27 @@
-# Hi, I'm Omkar Ranjeet Dhaibar
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Omkar Ranjeet Dhaibar — IT Infrastructure & Operations. Isometric 3D infrastructure network illustration." width="100%">
+</p>
 
-**IT Infrastructure & Operations | Network Security | Microsoft 365 & Intune**
+<h1 align="center">Omkar Ranjeet Dhaibar</h1>
+<p align="center"><strong>IT Infrastructure & Operations · Network Security · Microsoft 365 & Intune · Project Delivery</strong></p>
+<p align="center">
+  <a href="https://omkard1.github.io/">Explore my interactive portfolio</a> ·
+  <a href="https://www.linkedin.com/in/omkar-dhaibar-15772a19a/">Connect on LinkedIn</a>
+</p>
 
-Based in Thane, Maharashtra, India. IT infrastructure and operations professional with 5+ years of experience across education, banking and government deployments. I focus on reliable IT service delivery, secure networks, identity management, endpoint operations and infrastructure project delivery.
+## About me
 
-## Career highlights
+Based in Thane, Maharashtra, India, I am an IT infrastructure and operations professional with **5+ years of experience** across education, banking and government deployments. I focus on secure networks, reliable IT service delivery, digital workplace administration, endpoint operations and infrastructure project delivery.
 
-- Supported 1,000 users and managed 700 endpoints across two campuses.
-- Delivered two campus infrastructure projects worth approximately ₹60 lakh combined.
-- Coordinated a 10-member government deployment team across 50 police stations.
-- Administered Microsoft 365, Entra ID, Intune, licensing, MFA and access management.
+### Career highlights
 
-## Technical skills
+| Users supported | Endpoints managed | Campus project value | Government deployment |
+| :---: | :---: | :---: | :---: |
+| **1,000** | **700** | **₹60 lakh approx.** | **50 police stations** |
+
+Coordinated a 10-member government deployment team and delivered two campus infrastructure projects. Administered Microsoft 365, Entra ID, Intune, licensing, MFA and access management.
+
+## Technical expertise
 
 | Domain | Tools and capabilities |
 | --- | --- |
@@ -23,10 +33,19 @@ Based in Thane, Maharashtra, India. IT infrastructure and operations professiona
 
 ## Selected professional projects
 
-- **Campus infrastructure:** Two-site network, security, wireless, CCTV, identity and telephony rollout.
-- **Maharashtra Police CCTNS:** Project-based hardware and network deployment coordination.
-- **Microsoft 365:** Identity, licensing, access and endpoint administration for 700 users.
-- **Enterprise operations:** Regulated banking and end-user support in contractual client assignments.
+**Campus infrastructure — Pune & Thane**  
+Delivered two-site network, security, wireless, CCTV, identity and telephony rollouts worth approximately ₹60 lakh combined.
+
+**Maharashtra Police CCTNS**  
+Coordinated a 10-member team for project-based hardware and network deployments across 50 police stations.
+
+**Microsoft 365 & endpoint operations**  
+Identity, licensing, access and endpoint administration for 700 users.
+
+**Enterprise IT operations**  
+Regulated banking and enterprise end-user support through contractual client assignments, including SCCM, VDI and incident resolution.
+
+[Explore the full project portfolio and career timeline](https://omkard1.github.io/#projects)
 
 ## Education and certifications
 
@@ -35,6 +54,8 @@ Based in Thane, Maharashtra, India. IT infrastructure and operations professiona
 - IT Asset Management Foundations — BlueTally
 - ISO/IEC 20000 IT Service Management Associate — SkillFront
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/omkar-dhaibar-15772a19a/)
+## Connect
 
-[View my portfolio website](https://omkard1.github.io/)
+Open to permanent IT infrastructure and IT operations opportunities.
+
+[Portfolio website](https://omkard1.github.io/) · [LinkedIn](https://www.linkedin.com/in/omkar-dhaibar-15772a19a/)
