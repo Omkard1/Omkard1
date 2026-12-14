@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/omkar-portrait-banner.gif" alt="Omkar Ranjeet Dhaibar — IT Infrastructure & Operations. Photo-based digital portrait with animated layered 3D-style depth." width="100%">
+  <img src="assets/executive-profile-banner.jpg" alt="Omkar Ranjeet Dhaibar — IT Infrastructure & Operations. Photo-based digital executive portrait in a refined navy and champagne portfolio design." width="100%">
 </p>
 
 <h1 align="center">Omkar Ranjeet Dhaibar</h1>
 <p align="center"><strong>IT Infrastructure & Operations · Network Security · Microsoft 365 & Intune · Project Delivery</strong></p>
 <p align="center">
-  <a href="https://omkard1.github.io/">Explore my interactive portfolio</a> ·
+  <a href="https://omkard1.github.io/">View my executive portfolio</a> ·
   <a href="https://www.linkedin.com/in/omkar-dhaibar-15772a19a/">Connect on LinkedIn</a>
 </p>
 
@@ -45,7 +45,7 @@ Identity, licensing, access and endpoint administration for 700 users.
 **Enterprise IT operations**  
 Regulated banking and enterprise end-user support through contractual client assignments, including SCCM, VDI and incident resolution.
 
-[Explore the full project portfolio and career timeline](https://omkard1.github.io/#projects)
+[Explore the full project portfolio and career timeline](https://omkard1.github.io/#work)
 
 ## Education and certifications
 
